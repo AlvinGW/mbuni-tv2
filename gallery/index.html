@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mbuni Tv | Gallery</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header-wrapper">
+    <div class="top-bar">
+        <div class="location">
+            <i class="fa-solid fa-location-dot"></i>
+            Nairobi, Kenya
+        </div>
+
+        <div class="top-bar-right">
+            <div class="contact-top">
+                <i class="fa-solid fa-phone"></i> +254 729 327 206
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@mbunitv-y6o"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../images/logo.png" alt="Fortune Films Logo">
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="../about/index.html"><i class="fa-solid fa-user"></i> About</a></li>
+                <li><a href="../services/index.html"><i class="fa-solid fa-camera"></i> Services</a></li>
+                <li><a class="active" href="index.html"><i class="fa-solid fa-image"></i> Gallery</a></li>
+                <li><a href="../blog/index.html"><i class="fa-solid fa-blog"></i> Blog</a></li>
+                <li><a href="../contact/index.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+
+                <li class="book-btn">
+                    <a href="../contact/index.html">
+                        <i class="fa-solid fa-calendar-check"></i> Book Now
+                    </a>
+                </li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<section class="gallery-hero">
+    <div class="gallery-hero-overlay"></div>
+    <div class="gallery-hero-content reveal-item">
+        <span class="section-label">Our Gallery</span>
+        <h1>Moments We Captured. Stories We Brought To Life.</h1>
+        <p>Explore a cinematic collection of weddings, Ruracio ceremonies, events, music videos, drone visuals, real estate adverts and commercial productions by Mbuni Tv.</p>
+        <div class="gallery-hero-actions">
+            <a href="#photo-gallery" class="gallery-primary-btn">View Photos <i class="fa-solid fa-images"></i></a>
+            <a href="#video-highlights" class="gallery-secondary-btn">Watch Videos <i class="fa-solid fa-play"></i></a>
+        </div>
+    </div>
+</section>
+
+<main>
+    <section class="gallery-intro">
+        <div class="gallery-intro-text reveal-item">
+            <span class="section-label">Featured Work</span>
+            <h2>A visual showcase of our best creative productions</h2>
+            <p>From emotional wedding moments to bold brand adverts and high-impact aerial shots, every frame is crafted to tell a story with clarity, beauty and purpose.</p>
+        </div>
+        <div class="gallery-stats">
+            <div class="gallery-stat reveal-item"><strong>40+</strong><span>Photo Highlights</span></div>
+            <div class="gallery-stat reveal-item"><strong>5</strong><span>Short Reels</span></div>
+            <div class="gallery-stat reveal-item"><strong>6</strong><span>YouTube Features</span></div>
+        </div>
+    </section>
+
+    <section class="gallery-filter-section" id="photo-gallery">
+        <div class="gallery-section-head reveal-item">
+            <span class="section-label">Photo Gallery</span>
+            <h2>Browse By Category</h2>
+            <p>Use the filters to view specific project types.</p>
+        </div>
+
+        <div class="filter-buttons reveal-item">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="weddings">Weddings</button>
+            <button class="filter-btn" data-filter="ruracio">Ruracio</button>
+            <button class="filter-btn" data-filter="events">Events</button>
+            <button class="filter-btn" data-filter="music">Music Videos</button>
+            <button class="filter-btn" data-filter="drone">Drone Shots</button>
+            <button class="filter-btn" data-filter="real-estate">Real Estate</button>
+            <button class="filter-btn" data-filter="commercials">Commercials</button>
+            <button class="filter-btn" data-filter="birthdays">Birthdays</button>
+        </div>
+
+        <div class="gallery-masonry">
+            <article class="gallery-card reveal-item" data-category="weddings" data-index="0">
+                    <button class="gallery-open" type="button" aria-label="Open Wedding Story 1">
+                        <img src="../images/gallery1.jpg" alt="Wedding Story by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Weddings</small>
+                            <strong>Wedding Story</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="ruracio" data-index="1">
+                    <button class="gallery-open" type="button" aria-label="Open Ruracio Ceremony 2">
+                        <img src="../images/gallery2.jpg" alt="Ruracio Ceremony by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Ruracio</small>
+                            <strong>Ruracio Ceremony</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="events" data-index="2">
+                    <button class="gallery-open" type="button" aria-label="Open Live Event 3">
+                        <img src="../images/gallery3.jpg" alt="Live Event by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Events</small>
+                            <strong>Live Event</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="music" data-index="3">
+                    <button class="gallery-open" type="button" aria-label="Open Music Video 4">
+                        <img src="../images/gallery4.jpg" alt="Music Video by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Music</small>
+                            <strong>Music Video</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="drone" data-index="4">
+                    <button class="gallery-open" type="button" aria-label="Open Drone View 5">
+                        <img src="../images/gallery5.jpg" alt="Drone View by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Drone</small>
+                            <strong>Drone View</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="real-estate" data-index="5">
+                    <button class="gallery-open" type="button" aria-label="Open Property Showcase 6">
+                        <img src="../images/gallery-6.jpg" alt="Property Showcase by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Real Estate</small>
+                            <strong>Property Showcase</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="commercials" data-index="6">
+                    <button class="gallery-open" type="button" aria-label="Open Brand Advert 7">
+                        <img src="../images/gallery-7.jpg" alt="Brand Advert by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Commercials</small>
+                            <strong>Brand Advert</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="birthdays" data-index="7">
+                    <button class="gallery-open" type="button" aria-label="Open Birthday Shoot 8">
+                        <img src="../images/gallery-8.jpg" alt="Birthday Shoot by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Birthdays</small>
+                            <strong>Birthday Shoot</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="weddings" data-index="8">
+                    <button class="gallery-open" type="button" aria-label="Open Wedding Story 9">
+                        <img src="../images/gallery-9.jpg" alt="Wedding Story by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Weddings</small>
+                            <strong>Wedding Story</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="ruracio" data-index="9">
+                    <button class="gallery-open" type="button" aria-label="Open Ruracio Ceremony 10">
+                        <img src="../images/gallery-10.jpg" alt="Ruracio Ceremony by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Ruracio</small>
+                            <strong>Ruracio Ceremony</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="events" data-index="10">
+                    <button class="gallery-open" type="button" aria-label="Open Live Event 11">
+                        <img src="../images/gallery-11.jpg" alt="Live Event by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Events</small>
+                            <strong>Live Event</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="music" data-index="11">
+                    <button class="gallery-open" type="button" aria-label="Open Music Video 12">
+                        <img src="../images/gallery-12.jpg" alt="Music Video by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Music</small>
+                            <strong>Music Video</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="drone" data-index="12">
+                    <button class="gallery-open" type="button" aria-label="Open Drone View 13">
+                        <img src="../images/gallery-13.jpg" alt="Drone View by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Drone</small>
+                            <strong>Drone View</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="real-estate" data-index="13">
+                    <button class="gallery-open" type="button" aria-label="Open Property Showcase 14">
+                        <img src="../images/gallery-14.jpg" alt="Property Showcase by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Real Estate</small>
+                            <strong>Property Showcase</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="commercials" data-index="14">
+                    <button class="gallery-open" type="button" aria-label="Open Brand Advert 15">
+                        <img src="../images/gallery-15.jpg" alt="Brand Advert by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Commercials</small>
+                            <strong>Brand Advert</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="birthdays" data-index="15">
+                    <button class="gallery-open" type="button" aria-label="Open Birthday Shoot 16">
+                        <img src="../images/gallery-16.jpg" alt="Birthday Shoot by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Birthdays</small>
+                            <strong>Birthday Shoot</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="weddings" data-index="16">
+                    <button class="gallery-open" type="button" aria-label="Open Wedding Story 17">
+                        <img src="../images/gallery-17.jpg" alt="Wedding Story by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Weddings</small>
+                            <strong>Wedding Story</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="ruracio" data-index="17">
+                    <button class="gallery-open" type="button" aria-label="Open Ruracio Ceremony 18">
+                        <img src="../images/gallery-18.jpg" alt="Ruracio Ceremony by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Ruracio</small>
+                            <strong>Ruracio Ceremony</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="events" data-index="18">
+                    <button class="gallery-open" type="button" aria-label="Open Live Event 19">
+                        <img src="../images/gallery-19.jpg" alt="Live Event by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Events</small>
+                            <strong>Live Event</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="music" data-index="19">
+                    <button class="gallery-open" type="button" aria-label="Open Music Video 20">
+                        <img src="../images/gallery-20.jpg" alt="Music Video by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Music</small>
+                            <strong>Music Video</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="drone" data-index="20">
+                    <button class="gallery-open" type="button" aria-label="Open Drone View 21">
+                        <img src="../images/gallery-21.jpg" alt="Drone View by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Drone</small>
+                            <strong>Drone View</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="real-estate" data-index="21">
+                    <button class="gallery-open" type="button" aria-label="Open Property Showcase 22">
+                        <img src="../images/gallery-22.jpg" alt="Property Showcase by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Real Estate</small>
+                            <strong>Property Showcase</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="commercials" data-index="22">
+                    <button class="gallery-open" type="button" aria-label="Open Brand Advert 23">
+                        <img src="../images/gallery-23.jpg" alt="Brand Advert by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Commercials</small>
+                            <strong>Brand Advert</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="birthdays" data-index="23">
+                    <button class="gallery-open" type="button" aria-label="Open Birthday Shoot 24">
+                        <img src="../images/gallery-24.jpg" alt="Birthday Shoot by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Birthdays</small>
+                            <strong>Birthday Shoot</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="weddings" data-index="24">
+                    <button class="gallery-open" type="button" aria-label="Open Wedding Story 25">
+                        <img src="../images/gallery-25.jpg" alt="Wedding Story by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Weddings</small>
+                            <strong>Wedding Story</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="ruracio" data-index="25">
+                    <button class="gallery-open" type="button" aria-label="Open Ruracio Ceremony 26">
+                        <img src="../images/gallery-26.jpg" alt="Ruracio Ceremony by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Ruracio</small>
+                            <strong>Ruracio Ceremony</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="events" data-index="26">
+                    <button class="gallery-open" type="button" aria-label="Open Live Event 27">
+                        <img src="../images/gallery-27.jpg" alt="Live Event by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Events</small>
+                            <strong>Live Event</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="music" data-index="27">
+                    <button class="gallery-open" type="button" aria-label="Open Music Video 28">
+                        <img src="../images/gallery-28.jpg" alt="Music Video by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Music</small>
+                            <strong>Music Video</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="drone" data-index="28">
+                    <button class="gallery-open" type="button" aria-label="Open Drone View 29">
+                        <img src="../images/gallery-29.jpg" alt="Drone View by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Drone</small>
+                            <strong>Drone View</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="real-estate" data-index="29">
+                    <button class="gallery-open" type="button" aria-label="Open Property Showcase 30">
+                        <img src="../images/gallery-30.jpg" alt="Property Showcase by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Real Estate</small>
+                            <strong>Property Showcase</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="commercials" data-index="30">
+                    <button class="gallery-open" type="button" aria-label="Open Brand Advert 31">
+                        <img src="../images/gallery-31.jpg" alt="Brand Advert by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Commercials</small>
+                            <strong>Brand Advert</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="birthdays" data-index="31">
+                    <button class="gallery-open" type="button" aria-label="Open Birthday Shoot 32">
+                        <img src="../images/gallery-32.jpg" alt="Birthday Shoot by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Birthdays</small>
+                            <strong>Birthday Shoot</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="weddings" data-index="32">
+                    <button class="gallery-open" type="button" aria-label="Open Wedding Story 33">
+                        <img src="../images/gallery-33.jpg" alt="Wedding Story by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Weddings</small>
+                            <strong>Wedding Story</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="ruracio" data-index="33">
+                    <button class="gallery-open" type="button" aria-label="Open Ruracio Ceremony 34">
+                        <img src="../images/gallery-34.jpg" alt="Ruracio Ceremony by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Ruracio</small>
+                            <strong>Ruracio Ceremony</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="events" data-index="34">
+                    <button class="gallery-open" type="button" aria-label="Open Live Event 35">
+                        <img src="../images/gallery-35.jpg" alt="Live Event by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Events</small>
+                            <strong>Live Event</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="music" data-index="35">
+                    <button class="gallery-open" type="button" aria-label="Open Music Video 36">
+                        <img src="../images/gallery-36.jpg" alt="Music Video by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Music</small>
+                            <strong>Music Video</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="drone" data-index="36">
+                    <button class="gallery-open" type="button" aria-label="Open Drone View 37">
+                        <img src="../images/gallery-37.jpg" alt="Drone View by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Drone</small>
+                            <strong>Drone View</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="real-estate" data-index="37">
+                    <button class="gallery-open" type="button" aria-label="Open Property Showcase 38">
+                        <img src="../images/gallery-38.jpg" alt="Property Showcase by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Real Estate</small>
+                            <strong>Property Showcase</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="commercials" data-index="38">
+                    <button class="gallery-open" type="button" aria-label="Open Brand Advert 39">
+                        <img src="../images/gallery-39.jpg" alt="Brand Advert by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Commercials</small>
+                            <strong>Brand Advert</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article><article class="gallery-card reveal-item" data-category="birthdays" data-index="39">
+                    <button class="gallery-open" type="button" aria-label="Open Birthday Shoot 40">
+                        <img src="../images/gallery-40.jpg" alt="Birthday Shoot by Fortune Films" loading="lazy">
+                        <span class="gallery-overlay"></span>
+                        <span class="gallery-meta">
+                            <small>Birthdays</small>
+                            <strong>Birthday Shoot</strong>
+                            <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        </span>
+                    </button>
+                </article>
+        </div>
+    </section>
+
+    <section class="featured-highlights">
+        <div class="gallery-section-head reveal-item">
+            <span class="section-label">Curated Highlights</span>
+            <h2>Signature Moments</h2>
+        </div>
+        <div class="highlight-grid">
+            <article class="highlight-card reveal-item">
+                <img src="../images/gallery4.jpg" alt="Wedding highlight" loading="lazy">
+                <div><span>Weddings</span><h3>Elegant Wedding Stories</h3></div>
+            </article>
+            <article class="highlight-card reveal-item">
+                <img src="../images/gallery2.jpg" alt="Drone highlight" loading="lazy">
+                <div><span>Drone</span><h3>Aerial Cinematic Views</h3></div>
+            </article>
+            <article class="highlight-card reveal-item">
+                <img src="../images/gallery4.jpg" alt="Commercial highlight" loading="lazy">
+                <div><span>Commercial</span><h3>Brand-Focused Visuals</h3></div>
+            </article>
+        </div>
+    </section>
+
+    <section class="video-highlights" id="video-highlights">
+        <div class="gallery-section-head reveal-item">
+            <span class="section-label">Short Video Highlights</span>
+            <h2>Here are our Cinematic Reels</h2>
+            <p>Enjoy some of our best work at Mbuni Tv</p>
+        </div>
+        <div class="video-grid">
+            <article class="video-card reveal-item" data-video="../images/video-1.mp4">
+                    <div class="video-thumb">
+                        <video src="../images/drone-preview.mp4" muted playsinline preload="metadata"></video>
+                        <button type="button" class="play-video" aria-label="Play Wedding Highlight Reel"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <div class="video-card-body">
+                        <span>Weddings</span>
+                        <h3>Wedding Highlight Reel</h3>
+                        <p>Short cinematic preview crafted for web, social media and client presentation.</p>
+                    </div>
+                </article><article class="video-card reveal-item" data-video="../images/video-2.mp4">
+                    <div class="video-thumb">
+                        <video src="../images/video-2.mp4" muted playsinline preload="metadata"></video>
+                        <button type="button" class="play-video" aria-label="Play Ruracio Ceremony Recap"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <div class="video-card-body">
+                        <span>Ruracio</span>
+                        <h3>Ruracio Ceremony Recap</h3>
+                        <p>Short cinematic preview crafted for web, social media and client presentation.</p>
+                    </div>
+                </article><article class="video-card reveal-item" data-video="../images/video-3.mp4">
+                    <div class="video-thumb">
+                        <video src="../images/video-3.mp4" muted playsinline preload="metadata"></video>
+                        <button type="button" class="play-video" aria-label="Play Drone Property Tour"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <div class="video-card-body">
+                        <span>Drone</span>
+                        <h3>Drone Property Tour</h3>
+                        <p>Short cinematic preview crafted for web, social media and client presentation.</p>
+                    </div>
+                </article><article class="video-card reveal-item" data-video="../images/video-4.mp4">
+                    <div class="video-thumb">
+                        <video src="../images/video-4.mp4" muted playsinline preload="metadata"></video>
+                        <button type="button" class="play-video" aria-label="Play Music Video Highlight"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <div class="video-card-body">
+                        <span>Music</span>
+                        <h3>Music Video Highlight</h3>
+                        <p>Short cinematic preview crafted for web, social media and client presentation.</p>
+                    </div>
+                </article><article class="video-card reveal-item" data-video="../images/video-5.mp4">
+                    <div class="video-thumb">
+                        <video src="../images/video-5.mp4" muted playsinline preload="metadata"></video>
+                        <button type="button" class="play-video" aria-label="Play Event Livestream Recap"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <div class="video-card-body">
+                        <span>Events</span>
+                        <h3>Event Livestream Recap</h3>
+                        <p>Short cinematic preview crafted for web, social media and client presentation.</p>
+                    </div>
+                </article>
+        </div>
+    </section>
+
+    <section class="youtube-showcase">
+        <div class="gallery-section-head reveal-item">
+            <span class="section-label">YouTube Showcase</span>
+            <h2>Watch More On YouTube</h2>
+            <p>View videos from our Mbuni Tv Youtube</p>
+        </div>
+        <div class="youtube-grid">
+            <article class="youtube-card reveal-item">
+                    <div class="youtube-frame">
+                        <iframe width="560" height="315" src="https://www.youtube.com/live/Aco1Nv_gTwc?si=Dk5jI1AJEb4o4R_X" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <h3>YouTube Feature 1</h3>
+                    <p>Topics</p>
+                </article><article class="youtube-card reveal-item">
+                    <div class="youtube-frame">
+                        <iframe src="https://www.youtube.com/embed/QNiyrFVXSIY?si=2ixyVvsWth9OhqTE" title="Fortune Films YouTube Video 2" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                    <h3>YouTube Feature 2</h3>
+                    <p>Topics</p>
+                </article><article class="youtube-card reveal-item">
+                    <div class="youtube-frame">
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" title="Fortune Films YouTube Video 3" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                    <h3>YouTube Feature 3</h3>
+                    <p>Topics</p>
+                </article><article class="youtube-card reveal-item">
+                    <div class="youtube-frame">
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_4" title="Fortune Films YouTube Video 4" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                    <h3>YouTube Feature 4</h3>
+                    <p>Topics</p>
+                </article><article class="youtube-card reveal-item">
+                    <div class="youtube-frame">
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_5" title="Fortune Films YouTube Video 5" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                    <h3>YouTube Feature 5</h3>
+                    <p>Topics</p>
+                </article><article class="youtube-card reveal-item">
+                    <div class="youtube-frame">
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_6" title="Fortune Films YouTube Video 6" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                    <h3>YouTube Feature 6</h3>
+                    <p>Topics</p>
+                </article>
+        </div>
+    </section>
+
+    <section class="youtube-subscribe reveal-item">
+        <div>
+            <span class="section-label">Subscribe</span>
+            <h2>Subscribe To Mbuni Tv</h2>
+            <p>Stay updated with our latest productions, behind-the-scenes moments, event highlights and creative projects.</p>
+        </div>
+        <a href="https://www.youtube.com/@mbunitv-y6o" target="_blank" class="gallery-primary-btn">Subscribe On YouTube <i class="fa-brands fa-youtube"></i></a>
+    </section>
+
+    <section class="behind-scenes">
+        <div class="gallery-section-head reveal-item">
+            <span class="section-label">Behind The Scenes</span>
+            <h2>The work behind every polished frame</h2>
+        </div>
+        <div class="behind-grid">
+            <article class="behind-card reveal-item"><i class="fa-solid fa-video"></i><h3>Camera Setup</h3><p>Professional multi-angle production setups.</p></article>
+            <article class="behind-card reveal-item"><i class="fa-solid fa-helicopter"></i><h3>Drone Setup</h3><p>Aerial visuals for events, property and adverts.</p></article>
+            <article class="behind-card reveal-item"><i class="fa-solid fa-lightbulb"></i><h3>Lighting</h3><p>Clean lighting for interviews, shoots and events.</p></article>
+            <article class="behind-card reveal-item"><i class="fa-solid fa-display"></i><h3>Post Production</h3><p>Editing, color grading and final delivery.</p></article>
+        </div>
+    </section>
+
+    <section class="gallery-cta reveal-item">
+        <h2>Like What You See?</h2>
+        <p>Let us capture your next event, brand story or creative project with cinematic quality.</p>
+        <div>
+            <a href="../contact/index.html" class="gallery-primary-btn">Request Quotation <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="../services/index.html" class="gallery-secondary-btn">Explore Services <i class="fa-solid fa-camera"></i></a>
+        </div>
+    </section>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Close gallery"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <img id="lightboxImage" src="" alt="Gallery preview">
+    <button class="lightbox-arrow lightbox-next" type="button" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<div class="video-modal" id="videoModal" aria-hidden="true">
+    <button class="video-close" type="button" aria-label="Close video"><i class="fa-solid fa-xmark"></i></button>
+    <video id="modalVideo" controls playsinline></video>
+</div>
+
+<footer class="footer">
+    <i class="fa-solid fa-film footer-floating-icon"></i>
+    <div class="footer-container">
+        <div class="footer-col fade-stagger">
+            <div class="footer-logo"><img src="../images/logo.png" alt="Fortune Films Logo"></div>
+            <p class="footer-about">Capturing life’s most cinematic moments — from weddings and corporate events to music videos and creative productions.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@mbunitv-y6o"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col fade-stagger">
+            <h3 class="footer-title">Quick Links</h3>
+            <div class="footer-accent"></div>
+            <ul class="footer-links">
+                <li><a href="../index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+                <li><a href="../about/index.html"><i class="fa-solid fa-angle-right"></i> About</a></li>
+                <li><a href="../services/index.html"><i class="fa-solid fa-angle-right"></i> Services</a></li>
+                <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+                <li><a href="../blog/index.html"><i class="fa-solid fa-angle-right"></i> Blog</a></li>
+                <li><a href="../contact/index.html"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col fade-stagger">
+            <h3 class="footer-title">Contact Us</h3>
+            <div class="footer-accent"></div>
+            <ul class="footer-contact">
+                <li><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</li>
+                <li><i class="fa-solid fa-phone"></i> +254 729 327 206</li>
+                <li><i class="fa-solid fa-envelope"></i> info@Mbunitv.com</li>
+            </ul>
+            <a href="index.html" class="footer-portfolio-btn">View Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="footer-col fade-stagger">
+            <h3 class="footer-title">Website By</h3>
+            <div class="footer-accent"></div>
+            <p class="footer-credit">Designed & Developed by <strong>Ganch</strong><br><i class="fa-solid fa-envelope"></i> alvingachanja23@gmail.com<br><i class="fa-solid fa-phone"></i> +254 768 809 823</p>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Mbuni Tv. All Rights Reserved.</p></div>
+</footer>
+
+<a href="https://wa.me/254729327206?text=Hello%20Fortune%20Films!%20I%20would%20like%20to%20request%20a%20quotation." class="whatsapp-float" target="_blank" aria-label="WhatsApp Us">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-label">WhatsApp Us</span>
+</a>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
